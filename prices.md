@@ -129,3 +129,12 @@ No changes. No after-Christmas sales found at Adafruit/Seeed/SparkFun; no USB-C 
 
 Adafruit ESP32-C6 Feather (#5933) at DigiKey is effectively OUT OF STOCK: orderable as a backorder only, expected ~March 2027.
 The "63 in stock" reported 12-25 came from stale search-index data, not the live page. Treat all stock figures above from search snippets as UNVERIFIED.
+
+## Snapshot 2026-12-27 (daily check)
+
+Live store pages could not be read: this session's network blocks adafruit.com, digikey.com, seeedstudio.com, typeractive.xyz and crowdsupply.com. All stock below is UNVERIFIED (search results only).
+
+| Board | Chip | Seller | Price | Stock / note |
+|---|---|---|---|---|
+| Adafruit ESP32-C6 Feather (#5933) | ESP32-C6 | Adafruit | $14.95 | out of stock (unverified); DigiKey backorder to ~March per user; Micro Center sold out; Amazon unavailable; Pi Hut £14.10 "3 left" (unverified) |
+| Others | | | | no new data |
