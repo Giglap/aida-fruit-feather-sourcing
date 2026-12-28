@@ -138,3 +138,15 @@ Live store pages could not be read: this session's network blocks adafruit.com, 
 |---|---|---|---|---|
 | Adafruit ESP32-C6 Feather (#5933) | ESP32-C6 | Adafruit | $14.95 | out of stock (unverified); DigiKey backorder to ~March per user; Micro Center sold out; Amazon unavailable; Pi Hut £14.10 "3 left" (unverified) |
 | Others | | | | no new data |
+
+## Snapshot 2026-12-28 (daily check)
+
+Store sites still blocked by this session's network; all stock UNVERIFIED (search results, some cached years ago).
+
+| Board | Chip | Seller | Price | Stock / note |
+|---|---|---|---|---|
+| Adafruit ESP32-S3 Feather 4MB/2MB (#5477) | ESP32-S3 | Adafruit | $17.50 | "94 in stock" (unverified, cached) |
+| Adafruit ESP32-S3 Feather 8MB (#5323) | ESP32-S3 | Adafruit | $17.50 | in stock (unverified); USPS orders delayed |
+| Adafruit ESP32-S3 Feather 8MB w.FL (#5885) | ESP32-S3 | Adafruit | $17.50 | in stock (unverified) |
+| Framework keyboard Control Board | nRF54LM20A | Framework Marketplace | — | NEW WATCH: module for DIY wireless keyboards (preview); USB-C/charger/price not yet known |
+| Others | | | | no new data |
