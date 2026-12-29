@@ -150,3 +150,13 @@ Store sites still blocked by this session's network; all stock UNVERIFIED (searc
 | Adafruit ESP32-S3 Feather 8MB w.FL (#5885) | ESP32-S3 | Adafruit | $17.50 | in stock (unverified) |
 | Framework keyboard Control Board | nRF54LM20A | Framework Marketplace | — | NEW WATCH: module for DIY wireless keyboards (preview); USB-C/charger/price not yet known |
 | Others | | | | no new data |
+
+## Snapshot 2026-12-29 (daily check)
+
+Store sites still blocked; stock UNVERIFIED.
+
+| Board | Chip | Seller | Price | Stock / note |
+|---|---|---|---|---|
+| Framework keyboard Control Board | nRF54LM20A | Framework Marketplace | TBD | Keyboard ($99) preorders opened Nov 2026, Q1 2027 launch; runs ZMK (BLE HID keyboard firmware); 28 GPIO on 0.1" header; standalone board price/date not announced; whether charger is on the board itself unconfirmed |
+| Seeed XIAO nRF52840 | nRF52840 | Pimoroni (UK) | — | Pimoroni wholesale says discontinued there (one retailer; Seeed still lists it) |
+| Adafruit ESP32-C6 Feather | ESP32-C6 | Pimoroni (UK) | £12.45 | stock unknown |
