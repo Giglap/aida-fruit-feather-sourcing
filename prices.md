@@ -160,3 +160,7 @@ Store sites still blocked; stock UNVERIFIED.
 | Framework keyboard Control Board | nRF54LM20A | Framework Marketplace | TBD | Keyboard ($99) preorders opened Nov 2026, Q1 2027 launch; runs ZMK (BLE HID keyboard firmware); 28 GPIO on 0.1" header; standalone board price/date not announced; whether charger is on the board itself unconfirmed |
 | Seeed XIAO nRF52840 | nRF52840 | Pimoroni (UK) | — | Pimoroni wholesale says discontinued there (one retailer; Seeed still lists it) |
 | Adafruit ESP32-C6 Feather | ESP32-C6 | Pimoroni (UK) | £12.45 | stock unknown |
+
+## Snapshot 2026-12-30 (daily check)
+
+No changes. Seeed XIAO nRF52840 Plus still $10.40 at Seeed (RobotShop $11.02, Pi Hut £9.80). Store sites still blocked; stock unverified.
