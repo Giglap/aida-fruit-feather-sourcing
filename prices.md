@@ -164,3 +164,7 @@ Store sites still blocked; stock UNVERIFIED.
 ## Snapshot 2026-12-30 (daily check)
 
 No changes. Seeed XIAO nRF52840 Plus still $10.40 at Seeed (RobotShop $11.02, Pi Hut £9.80). Store sites still blocked; stock unverified.
+
+## Snapshot 2026-12-31 (daily check)
+
+No meaningful change. nice!nano v2 still ~$25 (Little Keyboards $24.99); several sellers show sold out/backordered (Boardsource, Prisma, Mechboards) — all unverified. Store sites still blocked.
