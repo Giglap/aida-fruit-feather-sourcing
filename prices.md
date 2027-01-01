@@ -168,3 +168,7 @@ No changes. Seeed XIAO nRF52840 Plus still $10.40 at Seeed (RobotShop $11.02, Pi
 ## Snapshot 2026-12-31 (daily check)
 
 No meaningful change. nice!nano v2 still ~$25 (Little Keyboards $24.99); several sellers show sold out/backordered (Boardsource, Prisma, Mechboards) — all unverified. Store sites still blocked.
+
+## Snapshot 2027-01-01 (daily check)
+
+No meaningful change. Adafruit ESP32 Feather V2 still $19.95 at Adafruit; stock mixed and unverified (RS: backorder; Digipart aggregator: 296). Store sites still blocked.
